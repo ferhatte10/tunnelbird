@@ -22,7 +22,7 @@ futures-channel = "0.3.34"
 futures-util = "0.3.34"
 gettext-rs = { version = "0.8.0", features = ["gettext-system"] }
 gtk = { version = "0.11.5", package = "gtk4", features = ["v4_14"] }
-qrcode = { version = "0.14.1", default-features = false }
+qrcode = { version = "0.15.0", default-features = false }
 serde = { version = "1.0.229", features = ["derive"] }
 tunnelbird-core = { path = "crates/core" }
 serde_json = "1.0.154"
